@@ -44,7 +44,7 @@ These are the Player Speed Threshold slider curves in gameplay_tuning: `speed_cu
 | speed_curve_playerspeedslidermin, x=1.0 | 31664 | 0.95 | **0.75** |
 
 - A 99-speed player goes from about 0.94 to 0.75 of max field speed, about 21% slower.
-- A 90-speed player loses about 15%, and a 75-speed player about 8–10%. The exact amount depends on the slider position.
+- A 90-speed player loses about 19–21% and a 75-speed player about 16–20%, depending on the slider position. Below rating 30 nothing changes, so the slowdown shrinks toward the bottom of the scale.
 
 ### 7d. Deep-drop slowdown (user-side anti-exploit)
 
