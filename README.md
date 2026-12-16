@@ -1,4 +1,4 @@
-# ANTICHEESEMOD 3.1.0 (College Football 27)
+# ANTICHEESEMOD 3.2.0 (College Football 27)
 
 Made by project-cfb-final in partnership with **SnowballPudi**, who gave permission to include his gameplay mods.
 
@@ -9,10 +9,12 @@ One `.fbmod` for MMC Mod Manager that combines:
 
 Since 3.1.0, SnowballPudi's passing changes (QB Read Progression, BLT Pass Trajectory) and ANTICHEESEMOD's QB changes share one passing file, so both are in.
 
+3.2.0 removes the user O-line blocking boost and the faster QB drop-back / scrambling boost, makes the CPU cancel play action against man blitzes and audible to a quick pass, and makes CPU D-linemen shed blocks faster against a scrambling QB. Full field list: `release-3.2.0/CHANGES.md`.
+
 ## Install
-1. Download `ANTICHEESEMOD3.fbmod` from the latest Release.
+1. Download `ANTICHEESEMOD-3.2.0.fbmod` from the latest Release.
 2. Put it in `MMC_ModManager\Mods\CollegeFB27`.
-3. Open Mod Manager, tick ANTICHEESEMOD 3.1.0, untick other gameplay mods that change the same files, and apply.
+3. Open Mod Manager, tick ANTICHEESEMOD 3.2.0 (untick 3.1.0), untick other gameplay mods that change the same files, and apply.
 4. Launch the game from Mod Manager.
 
 Built for the current Steam version of CFB 27 (Dec 2026). A game update may need a rebuild.
