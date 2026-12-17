@@ -1,3 +1,5 @@
+<img src="anticheesemod-icon.png" alt="ANTICHEESEMOD logo: cheese with a red X" width="96">
+
 # ANTICHEESEMOD 5.0.0 (College Football 27)
 
 Made by project-cfb-final in partnership with **SnowballPudi**, who gave permission to include his gameplay mods.
