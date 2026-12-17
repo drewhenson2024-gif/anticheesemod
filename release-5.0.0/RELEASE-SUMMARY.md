@@ -17,3 +17,4 @@
 - **4.2.1:** Pass rushers shed blocks more easily against a scrambling QB (bonus 1.0 → 1.25; EA stock 0.6).
 - **4.2.2:** Pass rushers can peel off toward a scrambler from a wider angle (160 → 190; EA stock 120).
 - **5.0.0:** Online release of 4.2.2.
+- Reduce user cheese attributes by 20.

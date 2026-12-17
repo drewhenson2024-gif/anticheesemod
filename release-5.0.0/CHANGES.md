@@ -12,3 +12,5 @@ For what changed since the last online version (3.2.3), see RELEASE-SUMMARY.md. 
 - First number +1 on each online upload.
 - Second number +1 when a build edits a new variable or removes one (puts it back to stock).
 - Third number +1 when a build only changes the value of a variable already edited.
+
+- Reduce user cheese attributes by 20.
