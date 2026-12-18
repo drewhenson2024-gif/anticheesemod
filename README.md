@@ -1,6 +1,6 @@
 <img src="anticheesemod-icon.png" alt="ANTICHEESEMOD logo: cheese with a red X" width="96">
 
-# ANTICHEESEMOD 5.0.0 (College Football 27)
+# ANTICHEESEMOD 6.0.0 (College Football 27)
 
 Made by project-cfb-final in partnership with **SnowballPudi**, who gave permission to include his gameplay mods.
 
@@ -22,7 +22,13 @@ Since 3.1.0, SnowballPudi's passing changes (QB Read Progression, BLT Pass Traje
 - CPU QB-run threat back to EA's scramble-count system, with "Stop QB Scramble" checked first.
 - Pass rushers shed blocks more easily against a scrambling QB (bonus 1.25, stock 0.6) and can peel off from a wider angle (190, stock 120).
 
-Version by version: `release-5.0.0/RELEASE-SUMMARY.md`. Every value compared with EA stock: `release-5.0.0/ALL-CHANGES-vs-stock.md`.
+6.0.0 (all values for the Simulation game style):
+- More injuries now keep players out of games: new severity tables, and the injury rate (6) is now set in both injury files. **Wear and Tear must be ON in the dynasty for in-game injuries to happen.**
+- CPU zone defenders break off coverage to chase a scrambling QB sooner.
+- ANTICHEESEMOD icon in Mod Manager.
+- Reduce user cheese attributes by 20.
+
+What changed since 5.0.0: `release-6.0.0/RELEASE-SUMMARY.md`. Every value compared with EA stock: `release-6.0.0/ALL-CHANGES-vs-stock.md`.
 
 ## Version numbers
 - First number goes up with each online release.
@@ -30,9 +36,9 @@ Version by version: `release-5.0.0/RELEASE-SUMMARY.md`. Every value compared wit
 - Third number goes up when a build only changes the number of a value already edited.
 
 ## Install
-1. Download `ANTICHEESEMOD-5.0.0.fbmod` from the latest Release.
+1. Download `ANTICHEESEMOD-6.0.0.fbmod` from the latest Release.
 2. Put it in `MMC_ModManager\Mods\CollegeFB27`.
-3. Open Mod Manager, tick ANTICHEESEMOD 5.0.0 (untick older versions), untick other gameplay mods that change the same files, and apply.
+3. Open Mod Manager, tick ANTICHEESEMOD 6.0.0 (untick older versions), untick other gameplay mods that change the same files, and apply.
 4. Launch the game from Mod Manager.
 
 Built for the current Steam version of CFB 27 (Dec 2026). A game update may need a rebuild.
