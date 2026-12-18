@@ -29,6 +29,8 @@ Since 3.1.0, the passing changes (QB read progression, pass trajectory) and ANTI
 
 What changed since 5.0.0: `release-6.0.0/RELEASE-SUMMARY.md`. Every value compared with EA stock: `release-6.0.0/ALL-CHANGES-vs-stock.md`.
 
+**Want to watch games instead of playing?** [CHEESEWATCH](CHEESEWATCH/README.md) is a separate optional download: CPU play calling plus All-22, end zone and sideline cameras.
+
 ## Version numbers
 - First number goes up with each online release.
 - Second number goes up when a build edits a new value or puts one back to stock.
