@@ -2,14 +2,14 @@
 
 # ANTICHEESEMOD 6.0.0 (College Football 27)
 
-Made by project-cfb-final in partnership with **SnowballPudi**, who gave permission to include his gameplay mods.
+Made by project-cfb-final.
 
 ## What it is
 One `.fbmod` for MMC Mod Manager that combines:
 - **ANTICHEESEMOD 2.0.0** (project-cfb-final): CPU QB lock-on time by awareness, loaded-box audibles, no scrambling against the blitz, Cover 0 / man blitz answers (max protect, quick passes, no play action), a CPU run defense that adjusts, and fewer press-man jams.
-- **SnowballPudi's gameplay mods**, merged in and shared with his permission as a project partner. Credit for those values goes to **SnowballPudi**.
+- **Gameplay tuning** for tackling, ball carriers, momentum, passing reads and pass trajectory, merged in at 3.0/3.1.
 
-Since 3.1.0, SnowballPudi's passing changes (QB Read Progression, BLT Pass Trajectory) and ANTICHEESEMOD's QB changes share one passing file, so both are in.
+Since 3.1.0, the passing changes (QB read progression, pass trajectory) and ANTICHEESEMOD's QB changes share one passing file, so both are in.
 
 3.2.0 removes the user O-line blocking boost and the faster QB drop-back / scrambling boost, makes the CPU cancel play action against man blitzes and audible to a quick pass, and makes CPU D-linemen shed blocks faster against a scrambling QB. 3.2.1 to 3.2.3 slow down QB scrambling, weaken user press and lock-on coverage, and make the player you control slower.
 

@@ -5,7 +5,7 @@
 - **6.0.0 has exactly the same game values as 5.1.5.** All 61 assets are byte-identical in the readback. Only the mod's name, version and description changed; the icon is the same.
 - This is the first online upload since 5.0.0, so the first number goes up (5.1.5 → 6.0.0).
 - Wear and Tear must be ON in the dynasty for in-game injuries to happen.
-- Authors: project-cfb-final + SnowballPudi. SnowballPudi's gameplay values are included with his permission and credited per row in ALL-CHANGES-vs-stock.md.
+- Author: project-cfb-final.
 - Reduce user cheese attributes by 20.
 
 For what changed since the last online version (5.0.0), see RELEASE-SUMMARY.md. For every value compared with EA stock on the Simulation game style, see ALL-CHANGES-vs-stock.md.

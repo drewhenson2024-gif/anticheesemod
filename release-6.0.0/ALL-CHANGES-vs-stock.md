@@ -26,7 +26,7 @@
 - **Source:**
   - **ours** plus the version.
   - **AC 0.3 / AC 2.0**: early ANTICHEESEMOD.
-  - **SP**: SnowballPudi's gameplay mods, merged in at 3.0/3.1 with his permission.
+  - **SP**: gameplay tuning merged in at 3.0/3.1.
 - **🆕 with a bold version** means it changed after 3.2.2.
 
 ## Version numbers (from 4.0.0)

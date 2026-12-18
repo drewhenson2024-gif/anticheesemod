@@ -88,7 +88,7 @@ Notes:
 | gameplay_tuning | qb_scramble_speed_curve, point x=0.3, Y | 35260 | 0.35 | **0.25** |
 | gameplay_tuning | qb_scramble_speed_curve, point x=1.0, Y | 35288 | 0.9 | **0.7** |
 
-- Y is the share of top speed a scrambling QB is allowed. SnowballPudi's version was 0.5 / 1.0, stock is 0.35 / 0.9, and 3.2.1 is 0.25 / 0.7.
+- Y is the share of top speed a scrambling QB is allowed. The 3.0 merged version was 0.5 / 1.0, stock is 0.35 / 0.9, and 3.2.1 is 0.25 / 0.7.
 - The curve exists only in the base gameplay_tuning file. The _gamestyle_simulation copy references it, so this one edit covers both gamestyles.
 - It applies to both teams' QBs. CPU QBs rarely scramble (and ANTICHEESEMOD already stops them scrambling against the blitz), so it lands mostly on the user.
 - The X positions and tangents are unchanged.
