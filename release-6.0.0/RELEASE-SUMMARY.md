@@ -6,10 +6,6 @@
 
 - **More injuries now keep players out of games (5.1.1 to 5.1.5).** By the severity weights, about 60% of real injuries (anything past wear) cost games, up from about 50%. On hard hits, 60% of severity rolls are now a real injury, up from 20%. Career-ending injuries stay off.
 - **Injury rate:** tuning_factor is 6 in both injury files. 5.0.0 had 6 in the Simulation file but 1 (EA stock) in the base file.
-- **CPU zone defenders break off coverage to chase a scrambling QB sooner (5.1.0):**
-  - zonecoverage Scramble_BreakChance_Balanced 0.35 → 0.55
-  - gameplan Defense_QbScramble_ZoneBreakQbDistanceFromLOSBonus 1.5 → 3.0
-  - gameplan Defense_QbScramble_BreakOnRunChanceBonus 0.5 → 0.75
 - **Mod icon added (5.0.1).**
 - Reduce user cheese attributes by 20.
 

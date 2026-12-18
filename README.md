@@ -24,7 +24,6 @@ Since 3.1.0, SnowballPudi's passing changes (QB Read Progression, BLT Pass Traje
 
 6.0.0 (all values for the Simulation game style):
 - More injuries now keep players out of games: new severity tables, and the injury rate (6) is now set in both injury files. **Wear and Tear must be ON in the dynasty for in-game injuries to happen.**
-- CPU zone defenders break off coverage to chase a scrambling QB sooner.
 - ANTICHEESEMOD icon in Mod Manager.
 - Reduce user cheese attributes by 20.
 

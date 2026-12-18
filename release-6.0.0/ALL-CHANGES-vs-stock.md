@@ -1,7 +1,7 @@
 # ANTICHEESEMOD 6.0.0: every change vs EA stock, as a Simulation league plays it
 
 - File: `ANTICHEESEMOD-6.0.0.fbmod`, 61 game files, 346,204 bytes, SHA256 `d74b511e…0a24abf2`.
-- 4.0.0 is 3.2.12 renumbered. 4.1.0 is 4.0.0 with the base ballrules catch difficulty back to stock. 4.2.0 is 4.1.0 with the CPU QB-run threat check back to EA's scramble system. 4.2.1 raises the scramble shed bonus to 1.25. 4.2.2 widens the Simulation scramble disengage angle to 190. **5.0.0 is the online release of 4.2.2 (same game values, first upload since 3.2.3).** 5.0.1 adds the ANTICHEESEMOD icon (no game values changed). **5.1.0 adds 3 CPU-defense values so defenders go after a scrambling QB sooner (zonecoverage and gameplan, both new to the mod).** 5.1.1 to 5.1.5 tune injuries: rate 6 in both injury files and new severity tables. **6.0.0 is the online release of 5.1.5 (same game values, first upload since 5.0.0).**
+- 4.0.0 is 3.2.12 renumbered. 4.1.0 is 4.0.0 with the base ballrules catch difficulty back to stock. 4.2.0 is 4.1.0 with the CPU QB-run threat check back to EA's scramble system. 4.2.1 raises the scramble shed bonus to 1.25. 4.2.2 widens the Simulation scramble disengage angle to 190. **5.0.0 is the online release of 4.2.2 (same game values, first upload since 3.2.3).** 5.0.1 adds the ANTICHEESEMOD icon (no game values changed). 5.1.1 to 5.1.5 tune injuries: rate 6 in both injury files and new severity tables. **6.0.0 is the online release of 5.1.5 (same game values, first upload since 5.0.0).**
 
 **How this list was made:**
 1. I pulled the current game's stock copy of all 59 files (2026-12-17).
@@ -54,7 +54,6 @@
 | **4.2.2** | Simulation scramble disengage angle 160 → 190 (base stays 180). | Defenders vs scrambling QB |
 | **5.0.0** | Online release. Same game values as 4.2.2. | — |
 | **5.0.1** | ANTICHEESEMOD icon added to the mod header. No game values changed. | — |
-| **5.1.0** | CPU zone defenders more likely to leave their zone for a scrambling QB (0.35 → 0.55). CPU "QB scramble" game plan: zones break farther from the line (1.5 → 3.0) and react to the run more often (0.5 → 0.75). | CPU defense vs scrambling QB |
 | **5.1.1 to 5.1.5** | Injuries, both files. Base tuning_factor 1 → 6 (Simulation was already 6). New severity tables, so more injuries cost games; on hard hits, far fewer rolls end as wear only. | Shared |
 | **6.0.0** | Online release. Same game values as 5.1.5. | — |
 
@@ -225,25 +224,6 @@ On Simulation, catch difficulty (Medium 0.9, Hard 0.8, VeryHard 0.6, Jumping 0.9
 
 ### catching
 Identical to stock in both files. They were restored in 🆕 **3.2.7**.
-
-### zonecoverage: CPU zone defenders (no Simulation copy) 🆕 **5.1.0**
-
-| Field | Sim stock | 3.2.3 | 6.0.0 on Sim | From | Who | Source |
-|---|---|---|---|---|---|---|
-| 🆕 **Scramble_BreakChance_Balanced** | 0.35 | (not in 3.2.3) | **0.55** | base (used by Sim) | CPU zone defenders vs scrambling QB | ours **5.1.0** |
-
-Most likely the chance a zone defender leaves his zone to chase a scrambling QB. Every other field is stock.
-
-### gameplan: CPU defensive game-plan boosts (no Simulation copy) 🆕 **5.1.0**
-
-These `Defense_QbScramble_*` boosts apply when the CPU defense is playing against a QB it has flagged as a scrambler ("Stop QB Scramble").
-
-| Field | Sim stock | 3.2.3 | 6.0.0 on Sim | From | Who | Source |
-|---|---|---|---|---|---|---|
-| 🆕 **Defense_QbScramble_ZoneBreakQbDistanceFromLOSBonus** | 1.5 | (not in 3.2.3) | **3.0** | base (used by Sim) | CPU defense vs scrambling QB | ours **5.1.0** |
-| 🆕 **Defense_QbScramble_BreakOnRunChanceBonus** | 0.5 | (not in 3.2.3) | **0.75** | base (used by Sim) | CPU defense vs scrambling QB | ours **5.1.0** |
-
-Every other field is stock, including Defense_QbScramble_QbSpyYardsCloserToLOS (2).
 
 ---
 
