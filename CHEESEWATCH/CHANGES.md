@@ -1,45 +1,10 @@
-# CHEESEWATCH 3.0.0
-
-3.0.0 = 2.2.0 uploaded (first number +1 on each online upload). The no-huddle fix and booth view zoom are not tested in game yet.
+# CHEESEWATCH 2.0.0
 
 Optional watch mode for ANTICHEESEMOD leagues. Tick it in Mod Manager to watch a game, untick it to play. ANTICHEESEMOD is not touched.
 
 Reduce user cheese attributes by 20.
 
-2.2.0 = 2.1.0 plus the user team staying out of no-huddle. New file edited, so the second number went up. Not tested in game yet.
-
-## New in 2.2.0: no no-huddle for the user team
-
-Problem: with CPU play calling on, the CPU calls the user team's plays, but when the offense script picks no-huddle the game waits for the human to choose the play.
-
-File: common/luascripts offense.lua (legacy file). Changes:
-- New helper CheeseWatch_AllowNoHuddle() at the top. It calls the game function GETAITEAM() (no stock script uses it) and returns false only when it answers 0 (or false). If the call fails, no-huddle stays allowed (stock behaviour).
-- All 25 no-huddle calls (SETPLAY(NOHUDDLEHURRYUP) in the late-half / losing sections, SETPLAY(NOHUDDLEOFF) in the tempo-coach sections) now run only when the helper allows it. When it doesn't, the script carries on to the normal play-call choice in the huddle.
-- Nothing else in the script changed.
-
-Assumption to check in game: GETAITEAM() = 1 for a CPU-controlled team and 0 for a human-controlled one.
-- Works: your team never goes no-huddle and never stalls; the CPU team still goes no-huddle late in halves.
-- Wrong guess: no-huddle still stalls your team, or the CPU team also stops going no-huddle (then the function means something else, and the fallback is no no-huddle for both teams in watch mode).
-
-Timeouts for the user team in Coach Mode: not in this build. The game doesn't run the timeout script for the human side, so no script edit can fix it.
-
-## New in 2.1.0: Coach Mode booth view
-
-Same booth spot, longer lens: players about 1.5x bigger.
-
-| Asset (content/cameras/actiontrees/) | Offset | Field (inferred) | Stock | New | Used for |
-|---|---|---|---|---|---|
-| sidelinecam_coach_boothview | 2024 | lens focal length, mm | 43 | 65 | booth view during the play |
-| sidelinecam_coach_boothviewpreplay | 1176 | lens focal length, mm | 43 | 65 | booth view before the snap |
-| sidelinecam_coach_boothviewshake | 1696 | lens focal length, mm | 43 | 65 | booth view when the camera shakes |
-
-Why these: A stock screenshot, measured from the yard lines, gives a 43.2 mm lens at the stadium's booth position (81.8 m from midfield, 32.8 m high). These assets store exactly 43. The coach_50yd_1 shots edited in 1.1.0/2.0.0 are a different camera (still edited, unchanged from 2.0.0).
-
-Estimated width in view with the ball near midfield (yards): near sideline 61 -> 40, middle of field 81 -> 53, far sideline 101 -> 67.
-
-Left stock: the booth zoom views (sidelinecam_coach_boothviewzoom, zoompreplay, zoomshake) already use an 85 mm lens.
-
-Limit: the camera position is one fixed spot per stadium near the 50 and only turns to follow the ball. It looks straight across near midfield and at an angle near the goal lines. This build does not change that.
+2.0.0 has the same content as 1.1.0. It is the first online upload, so the first number went up.
 
 ## What it changes vs stock
 
